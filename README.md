@@ -19,3 +19,12 @@ O diretório deve distinguir relato pessoal, documento, resposta institucional e
 
 ## Acessibilidade
 A interface inclui landmarks semânticos, rótulos de formulário, texto alternativo, navegação por teclado, indicador de foco, link para pular ao conteúdo e suporte a `prefers-reduced-motion`.
+
+
+## Páginas editoriais e fontes jurídicas
+- `organizacoes/nubank.html`: cronologia de falhas e relatos públicos sobre o uso do nome social no Nubank.
+- A seção Direitos reúne links para Constituição Federal, Código Civil, Decreto nº 8.727/2016, ADI 4.275, RE 670.422/Tema 761, Resolução CNJ nº 625/2025 e ADO 26.
+- A equiparação da homotransfobia ao racismo não significa que toda falha cadastral configure automaticamente crime. O texto da página ressalta a necessidade de analisar a conduta concreta.
+
+## Critérios de publicação
+As notícias e reclamações citadas na página do Nubank documentam episódios e relatos específicos, não uma auditoria integral ou prova de que todos os fluxos atuais estejam falhando. A resposta oficial da empresa deve aparecer junto dos relatos para contextualização.
