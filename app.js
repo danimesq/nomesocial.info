@@ -1,6 +1,6 @@
 /* Registros iniciais transcritos de Tasks.txt: apontamentos históricos, não auditorias atuais. */
 const organizations = [
-{name:"Nubank",sector:"Finanças",status:"enabling",label:"Relato favorável"},
+{name:"Nubank",sector:"Finanças",status:"partial",label:"Histórico de falhas e relatos",href:"organizacoes/nubank.html"},
 {name:"C6 Bank",sector:"Finanças",status:"enabling",label:"Relato favorável"},
 {name:"Vivo",sector:"Telecomunicações",status:"ignoring",label:"Relato de dificuldade"},
 {name:"Claro",sector:"Telecomunicações",status:"ignoring",label:"Relato de dificuldade"},
