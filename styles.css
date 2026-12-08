@@ -37,3 +37,5 @@
 .personal-note blockquote{margin:0;max-width:1000px;font:italic 700 clamp(1.35rem,2.5vw,2.15rem)/1.28 var(--serif)}
 .personal-note-credit{margin:20px 0 0;color:var(--muted);font-size:.82rem}
 @media(max-width:640px){.identity-note{padding:12px 12px 18px}.identity-note img{max-height:220px}.identity-note-copy{padding-inline:6px}.rights-section{padding:42px 4px}.rights-grid{grid-template-columns:1fr}.law-card-wide{grid-column:auto}.law-card{padding:19px}.personal-note{margin:22px 0 38px;padding:25px 20px}.personal-note:before{font-size:5rem;right:14px;top:-12px}}
+
+.organization-name-link{text-decoration:none}.organization-name-link:hover{color:#a43c63;text-decoration:underline;text-underline-offset:3px}.organization-row.status-partial .status-dot{background:var(--orange)}
