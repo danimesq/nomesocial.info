@@ -39,3 +39,6 @@
 @media(max-width:640px){.identity-note{padding:12px 12px 18px}.identity-note img{max-height:220px}.identity-note-copy{padding-inline:6px}.rights-section{padding:42px 4px}.rights-grid{grid-template-columns:1fr}.law-card-wide{grid-column:auto}.law-card{padding:19px}.personal-note{margin:22px 0 38px;padding:25px 20px}.personal-note:before{font-size:5rem;right:14px;top:-12px}}
 
 .organization-name-link{text-decoration:none}.organization-name-link:hover{color:#a43c63;text-decoration:underline;text-underline-offset:3px}.organization-row.status-partial .status-dot{background:var(--orange)}
+
+/* Destaques líquidos em azul para marcações editoriais. */
+mark{color:#075b91;background:linear-gradient(135deg,rgba(115,205,255,.48),rgba(177,232,255,.72) 48%,rgba(91,181,239,.42));border:1px solid rgba(74,169,224,.42);border-radius:999px;padding:.08em .48em .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone;box-shadow:inset 0 1px 2px rgba(255,255,255,.9),inset 0 -2px 5px rgba(42,142,202,.14),0 2px 8px rgba(57,156,211,.12);text-shadow:0 1px 0 rgba(255,255,255,.65)}
