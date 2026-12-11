@@ -1,5 +1,6 @@
 /* Registros do observatório. Cada item distingue relato pessoal, fonte pública e situação editorial. */
 const organizations = [
+{name:"Governo Federal",sector:"Serviços essenciais",status:"partial",label:"Disputa judicial · fluxos distintos",href:"organizacoes/governo-federal.html",meta:"MPF pediu nome social como único nome na CIN e retirada do campo sexo; a União recorreu, o TRF1 suspendeu a liminar e o MPF contestou a suspensão. CPF e gov.br seguem fluxo próprio pela Receita Federal."},
 {name:"Nubank",sector:"Finanças",status:"partial",label:"Em acompanhamento · falhas documentadas",href:"organizacoes/nubank.html",meta:"Nota oficial de março de 2025 e relatos públicos posteriores; consulte a cronologia."},
 {name:"C6 Bank",sector:"Finanças",status:"enabling",label:"Relato pessoal favorável",meta:"Experiência pessoal da criadora do projeto. Não é auditoria independente."},
 {name:"PicNic (GnosisPay)",sector:"Finanças",status:"enabling",label:"Relato pessoal favorável",meta:"Experiência pessoal da criadora do projeto; fluxos específicos ainda não detalhados publicamente."},
