@@ -31,3 +31,7 @@ Reclamações públicas documentam relatos específicos, não auditorias integra
 
 ## Acessibilidade
 A interface inclui landmarks semânticos, rótulos de formulário, texto alternativo, navegação por teclado, indicador de foco, link para pular ao conteúdo e suporte a `prefers-reduced-motion`.
+
+
+## Mapa de categorias com lacunas
+A seção “Onde o nome social quase não aparece” reúne setores e etapas prioritárias para investigação (bilhetes rodoviários, passagens aéreas, ingressos, hospedagem, entregas, entre outros). A lista é um mapa de hipóteses editoriais, não uma classificação negativa universal. Cada avaliação concreta deve identificar organização, etapa, data e evidência, distinguindo o nome de exibição dos dados estritamente necessários à validação documental.
