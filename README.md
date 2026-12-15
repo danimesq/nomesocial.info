@@ -23,6 +23,8 @@ Uma correção posterior pode alterar a classificação sem apagar o histórico.
 - `organizacoes/vivo.html`: relatos públicos sobre atualização e reversão cadastral.
 - `organizacoes/claro.html`: decisões judiciais noticiadas sobre desrespeito ao nome social.
 - `organizacoes/clickbus.html`: relato envolvendo embarque em serviço da Viação Cometa comprado pela plataforma ClickBus, sem atribuir automaticamente responsabilidade à plataforma.
+- `organizacoes/eucatur.html`: relato pessoal negativo sobre atendimento que exigiu consulta ao gerente e espera de pelo menos 15 minutos para tratar do nome social.
+- Catarinense: experiência pessoal negativa incluída no diretório; detalhes do atendimento ainda pendentes de documentação.
 - `organizacoes/mercado-pago.html` e `organizacoes/mercado-livre.html`: páginas separadas para distinguir serviços financeiros e marketplace.
 - `organizacoes/enel.html`: registro de redenção baseado em experiência pessoal, com escopo a detalhar.
 
